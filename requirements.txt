@@ -6,7 +6,7 @@ pandas
 numpy
 joblib
 requests
-scikit-learn
+scikit-learn==1.6.1
 shap>=0.42.1
 
 
